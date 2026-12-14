@@ -1,2 +1,10 @@
-# url-shortener-aws
-Serverless URL shortener on AWS (API Gateway, Lambda, DynamoDB, S3) deployed with CloudFormation
+# Serverless URL Shortener on AWS
+
+## Architecture
+![Architecture](docs/architecture.png)
+
+## Tech stack
+## Design decisions
+## How to deploy
+## Screenshots
+## Lessons learned
